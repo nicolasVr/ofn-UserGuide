@@ -1,27 +1,42 @@
 # Change Profile Managers/Owners
 
-It is common for a producer's profile to be created by a hub and then for the hub to add the producer as a manager of that profile. It's also common to then transfer the "ownership" (primary manager) of the profile to the producer when the producer accepts to manage their profile and product catalog themselves.&#x20;
+It is common for a producer's profile to be created by a hub and then for the hub to add the producer as a manager of that profile. It's also common to then transfer the "ownership" (primary manager) of the profile and "notifications" to the producer when the producer accepts to manage their profile and product catalogue themselves. To do this the producer needs to be added as a manager and then "ownership" and "notifications" transferred.
 
-To add a new manager and eventually transfer ownership, here is the procedure to follow:&#x20;
+Enterprises may also want additional people to be able to assist with the administration, these people can also be added as managers in order to carry out that work.
+
+{% hint style="info" %}
+All the activities on this page require you to be the owner of the enterprise
+{% endhint %}
+
+#### **Adding a new manager (Must be logged in with owner email address)**&#x20;
+
+To add a new manager, here is the procedure to follow:&#x20;
 
 * On the admin dashboard, go to the Users menu of your Enterprise settings (Enterprise > Settings > Users):
 
-![](../../.gitbook/assets/users.jpg)
 
-* Under "Managers", search for the email of the producer you would like to add as a manager.
 
-**Case 1: The Producer in question already has a user account with OFN:** \
-Their email will already be registered with us and so it will appear as you start to type. Select and click 'Update' (red button, bottom right) to save.
+<figure><img src="../../.gitbook/assets/Manage Users.jpg" alt=""><figcaption></figcaption></figure>
+
+* When the users page is opened you will see a list of the existing managers and which of those managers is the owner and which is to receive the email notifications for the Enterprise. They can be the same person or two different people.
+* To add a new manager click on the 'Invite Manager' Button and a pop-up box will appear:
+
+<figure><img src="../../.gitbook/assets/Invite New User.jpg" alt=""><figcaption></figcaption></figure>
+
+* Enter the new Manager's email address.  If the email address of the person is already known to OFN it will appear in the dropdown list for you to select. If it doesn't it will inform you that there is no result, in this case just enter the email required.
+* Once you have entered the email address click on 'Invite', the new manager will be added to the list. If they are new to OFN they will be sent an email to set-up their OFN account and once verified a green tick will appear by their email address.
 
 {% hint style="warning" %}
-Warning: you must search for the exact **full** email. We recommend searching our list of users by copying and pasting the **entire** email address.
+Warning: We recommend searching our list of users by copying and pasting the **entire** email address to avoid selecting the wrong one or adding a new misspelt email address
 {% endhint %}
 
-**Case 2: The Producer in question does not yet have a user account with OFN:**\
-In this case, you cannot find their email when you type in the box 'Add an Existing User'. You must then click on "Add an Unregistered User" just below, next to the 'Invite Manager' field. \
-The producer will then receive an email from us to confirm their registration.  On following the instructions detailed in the email they will be able to complete setting up their OFN account, including adding a password.
+#### **Updating the owner and person to receive notifications**<br>
 
-Once the producer is a manager of the enterprise profile you created on their behalf, you can choose to name them the main manager and/or the contact to receive order notification.  At this stage, as a hub manager you may wish to remove yourself from the list of managers.&#x20;
+Once a manager has been added if ownership is to be transferred, this can be done by clicking on the 'owner' option next to the email of the elected manager. There can only be one named owner.
+
+If they are also to receive the order notifications, this can be done by clicking on the 'notification' option next to the email of the elected manager. There can only be one named person to be sent notifications.
+
+Once ownership has been transferred you will no longer be able to amended these settings. If you no longer need access the new owner can remove you as a manager.
 
 {% hint style="warning" %}
 Do not forget to click 'Update' to save your changes!
@@ -33,3 +48,12 @@ If you receive a message stating that _the new user has reached their limit_, co
 
 This measure is intended to avoid the mass creation of spam profiles by robots, something that could blow our server and make the platform unavailable. It is a common preventative measure.
 {% endhint %}
+
+#### **Removing managers**<br>
+
+The owner of the enterprise is able to remove people who are listed as managers if they no longer need to help administer. To remove access click on the bin icon next to the manager that is to be removed.  If that manager is currently set to receive the email notifications you will need to reassign that first.
+
+{% hint style="warning" %}
+Do not forget to click 'Update' to save your changes!
+{% endhint %}
+
